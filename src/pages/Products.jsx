@@ -7,7 +7,7 @@ const plants = [
     price: 45000,
     description: "Una hermosa planta tropical para interiores.",
     category: "Tropical",
-    image: "/Monstera.jpg",
+    image: `${import.meta.env.BASE_URL}Monstera.jpg`,
   },
   {
     id: 2,
@@ -15,7 +15,7 @@ const plants = [
     price: 35000,
     description: "Una planta verde y frondosa perfecta para interiores.",
     category: "Interior",
-    image: "/Helecho Boston.jpg",
+    image: `${import.meta.env.BASE_URL}Helecho Boston.jpg`,
   },
     {
     id: 3,
@@ -23,7 +23,7 @@ const plants = [
     price: 55000,
     description: "Una elegante planta con hermosas flores.",
     category: "Floración",
-    image: "/Orquidea blanca.jpg",
+    image: `${import.meta.env.BASE_URL}Orquidea blanca.jpg`,
   },
   {
     id: 4,
@@ -31,7 +31,7 @@ const plants = [
     price: 48000,
     description: "Una planta tropical de hojas grandes y decorativas.",
     category: "Tropical",
-    image: "/Calathea Orbifolia.jpg",
+    image: `${import.meta.env.BASE_URL}Calathea Orbifolia.jpg`,
   },
   {
     id: 5,
@@ -39,7 +39,7 @@ const plants = [
     price: 30000,
     description: "Una planta resistente y fácil de cuidar en interiores.",
     category: "Interior",
-    image: "/Poto Dorado.jpg",
+    image: `${import.meta.env.BASE_URL}Poto Dorado.jpg`,
   },
   {
     id: 6,
@@ -47,7 +47,7 @@ const plants = [
     price: 40000,
     description: "Una planta resistente ideal para decorar cualquier espacio.",
     category: "Interior",
-    image: "/Sansevieria.jpg",
+    image: `${import.meta.env.BASE_URL}Sansevieria.jpg`,
   },
 ];
 
