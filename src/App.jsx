@@ -7,7 +7,7 @@ import Cart from "./pages/Cart";
 function App() {
   const [cart, setCart] = useState([]);
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/e-plantShopping">
     <nav className="navbar">
      <Link to="/">🏠 Inicio</Link>
      <Link to="/products">🌱 Plantas</Link>
